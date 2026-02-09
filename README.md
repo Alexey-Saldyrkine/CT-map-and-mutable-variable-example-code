@@ -467,7 +467,7 @@ Secondly, because we create a complete class template specialization using the f
 
 I hope you understand that these methods are understandable, informative, and interesting. I believe these methods will be useful for metaprogramming, and I hope you will be able to use reflection to improve your code's performance, readability, maintainability, and safety.
 
-I’ll leave you with a link[6] to a repository where I have made, which has the previously described classes and their tests, as well as a universal enum and compile-time random number generator. 
+I’ll leave you with a link[6] to a repository that I have made, which has the previously described classes and their tests, as well as a universal enum and compile-time random number generator. 
 
 Bibliography
 
